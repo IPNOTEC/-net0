@@ -58,6 +58,7 @@ body::after {
 .shell {
   width: 100vw;
   height: 100vh;
+  height: 100dvh;
   max-width: 480px;
   background: #000;
   display: flex;
@@ -773,8 +774,7 @@ body::after {
   text-shadow: 0 0 10px rgba(255,98,0,0.7) !important;
 }
 .shell.admin-mode .sb-live,
-.shell.admin-mode .sb-clock,
-.shell.admin-mode .btn-session-terminate { opacity: 0 !important; pointer-events: none; }
+.shell.admin-mode .sb-clock { opacity: 0 !important; pointer-events: none; }
 .admin-mode-label {
   display: none;
   font-family: var(--head);
@@ -833,9 +833,9 @@ body::after {
 /* SESSION TERMINATE BUTTON — top right status bar */
 .btn-session-terminate {
   font-family: var(--font);
-  font-size: 0.38rem;
+  font-size: 0.44rem;
   letter-spacing: 0.08em;
-  padding: 3px 7px;
+  padding: 4px 10px;
   background: rgba(255,34,68,0.12);
   border: 1px solid rgba(255,34,68,0.5);
   color: #FF2244;
@@ -1076,7 +1076,7 @@ body::after {
   </div>
 
   <!-- TICKET CTA - TOP (PERSISTENT) -->
-  <a href="https://www.ipnotec.net" target="_blank" class="ticket-cta-top">
+  <a href="https://net-delta.vercel.app" target="_blank" class="ticket-cta-top">
     <span>➤ CREATE YOUR <span class="five05-orange">505</span> RECON ACCOUNT ➤</span>
   </a>
 
@@ -1242,7 +1242,7 @@ body::after {
   </div>
 
   <!-- TICKET CTA - BOTTOM (PERSISTENT) -->
-  <a href="https://www.ipnotec.net" target="_blank" class="ticket-cta-bottom">
+  <a href="https://net-delta.vercel.app" target="_blank" class="ticket-cta-bottom">
     <span>➤ CREATE YOUR <span class="five05-green">505</span> RECON ACCOUNT ➤</span>
   </a>
 </div>
